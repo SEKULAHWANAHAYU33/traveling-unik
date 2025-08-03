@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Traveling Unik</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div class="logo">TravelingUnik</div>
+    <ul>
+      <li><a href="#kelimutu">Kelimutu</a></li>
+      <li><a href="#cappadocia">Cappadocia</a></li>
+      <li><select id="languageSelect">
+        <option value="id">🇮🇩 Indonesia</option>
+        <option value="en">🇬🇧 English</option>
+      </select></li>
+      <li><button id="toggleMode">🌙</button></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1 data-i18n="headerTitle">Temukan Tempat Unik di Dunia</h1>
+    <p data-i18n="headerSubtitle">Perjalananmu dimulai dari sini 🚀</p>
+  </header>
+
+  <section class="destinasi">
+    <article id="kelimutu">
+      <h2 data-i18n="kelimutuTitle">Danau Kelimutu - Indonesia</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Kelimutu_Summit.jpg" alt="Danau Kelimutu" onclick="openModal('Kelimutu', 'Danau tiga warna yang unik di Flores.')"/>
+      <p data-i18n="kelimutuDesc">Danau dengan tiga warna berbeda yang berubah secara alami.</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!..." width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </article>
+
+    <article id="cappadocia">
+      <h2 data-i18n="cappadociaTitle">Cappadocia - Turki</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Cappadocia_ballons_2010.JPG" alt="Cappadocia" onclick="openModal('Cappadocia', 'Wilayah dengan balon udara & lanskap batu unik.')"/>
+      <p data-i18n="cappadociaDesc">Pemandangan balon udara dan formasi batu yang luar biasa.</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!..." width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </article>
+  </section>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p data-i18n="footerText">© 2025 Traveling Unik | Dibuat dengan 💙</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
